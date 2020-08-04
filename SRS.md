@@ -1,15 +1,21 @@
-Introduction:- Now, we are facing a pandemic situation due to novel Corona virus (COVID -19).In this tough
+# Chapter 1
+## Introduction
+Now, we are facing a pandemic situation due to novel Corona virus (COVID -19).In this tough
 time it is very risky to go outside and see a doctor for health issue even if it is not for corona virus.A remote
 meeting would be beneficial for both doctors and patient in this situation. And hospitals can be the medium
 by which they can reach for each other.So, a hospital management system would be could be the solution for
 hospitals ,doctors and patients.We have to make a system where all these three parties can meet their health
-related needs.
-1.1 Purpose
+related needs. 
+
+## 1.1 Purpose  
+
 Our main target is to create such a website based system that will create a platform where patients can easily
 get treatment without hassle and risk of going outside in this pandemic situation.We are trying to bring the
 hospital into patients device where he/she can get most of the services he/she usually gets when physically
-present in hospital. Hospital authority will be in control of whole system.
-1.2 Intended Audience
+present in hospital. Hospital authority will be in control of whole system.  
+
+## 1.2 Intended Audience
+
 The intended audience of this SRS would be patients and specific employees like manager and Receptionist,
 consultants and System operators of the hospital with the objective to refer and analyze the information This
 system is intended also for
