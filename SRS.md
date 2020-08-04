@@ -51,102 +51,137 @@ At last, users can use this application and give their valuable feedback to us.
 
 ## 1.4 Product Scope   
  
-This Hospital management system is created for the hospital to provide them with a virtual place where they can provide their service to the general people. Using this system will be beneficial for both the hospital and patients. It also has many unique and attractive features that will attract a user to this system and make them stay with system over another similar system. The main features are :  
+This Hospital management system is created for the hospital to provide them with a virtual place where they can provide their service to the general people. Using this system will be beneficial for both the hospital and patients. It also has many unique and attractive features that will attract a user to this system and make them stay with the system over another similar system. The main features are :   
+ 
 * **Easy registration**
 * **Information/help Desk**
 * **Searching Doctor by doctor's name/disease name/tags**
 * **Downloadable prescription prescribed by doctors**
-  
+* **User history**
+* **Rate a doctor's service**
+* **Report on a doctor's service**
+* **Appointment**
+* **Easy hassle-free appointment cancellation**
+* **SMS/Email notification**  
+
+## 1.5 Risk Definition ##   
+Since this is a web application there is always a risk of being hacked. And the biggest risk is convincing a user to move into this system over the traditional method. And holding them back from switching into another similar system.  
+
+# Chapter 2
+
+## 2.1 User Classes and Characteristics  
 
 
+****The entire project mainly consists of 3 modules, which are****  
 
---------------------------------------------------
-The scope of production management can be considered from the point of view of both strategic decisions
-influencing the production system and at the operation level. This system will be used in any hospital, clinic
-, pathology lab to get information from patient and to storing data for future usage. The strategic level
-decisions are mainly concerned with the design of product and production system. . No one will be deprived
-from treatment. We could gathered information how many we are serving people properly and how we get
-response from them. Is it increasing or decreasing and how we making more profit after giving them best
-treatment. This analysis will help use for production. We will give patient treatment though in hospital or
-patient house and also on telephone. The scope of production management can be considered from the point of
-view of both strategic decisions influencing the production system and at the operation level. This system will
-be used in any hospital, clinic , pathology lab to get information from patient and to storing data for future
-usage. The strategic level decisions are mainly concerned with the design of product and production system.
-Due to this pandemic situation chances are high from both perspective. We are basically building this website
-for popularity and making business due to see COVID19 situation gave this idea. This will undoubtedly helpful
-for people and profitable for s. Discipline gives anyone success and this idea is based on discipline. We could
-maintain social distance so safety will automatically maintained for both doctors and patients. No one will be
-deprived from treatment. We could gathered information how many we are serving people properly and how
-we get response from them. Is it increasing or decreasing and how we making more profit after giving them
-best treatment. This analysis will help use for production. We will give patient treatment though in hospital
-or patient house and also on telephone.
-4
-Chapter 2
-Chapter 2
-2.1 User Classes and Characteristics
-The entire project mainly consists of 3 modules, which are
-• Admin module
-• User module
-• Doctor module
-} Admin module:
-• Dashboard: In this section, admin can view the Patients, Doctors, Appointments and New queries.
-• Doctors: In this section, admin can add doctor’s specialisation and mange doctors (Add/Update).
-• Users: In this section, admin can view users detail(who take online appointment) and also have right to
-delete irrelevant user.
-• Patients: In this section, admin can view patient’s details.
-• Appointment History: In this section, admin can view appointment history.
-• Contact us Queries: In this section, admin can view queries which are send by users.
-• Doctor Session Logs: In this section, admin can see login and logout time of doctor.
-• User Session Logs: In this section, admin can see login and logout time of user.
-• Reports: In this section, admin can view reports of patients in particular periods.
-• Patient Search: In this section, admin can search patient with the help of patient name and mobile number.
-Admin can also change his/her own password.
-User module (patient):
-• Dashboard: In this section, patients can view the his/her profile, Appointments and Book Appointment.
-• Book Appointment: In this section, Patient can book his/her appointment.
-• Appointment History: In this section, Patients can see his/her own appointment history.
-• Medical History: In this section, Patients can see his/her own appointment history.
-User can update his/her profile, change the password and recover the password.
-Doctor module:
-• Dashboard: In this section, doctor can view his/her own profile and online appointments.
-• Appointment History: In this section, Doctor can see patient’s appointment history.
-Chapter 2: Chapter 2 5
-• Patients: In this section, doctor can manage patients (Add/Update).
-• Search: In this section, doctor can search patient with the help of patient name and mobile number.
-Doctor can also update his profile, change the password and recover the password.
-2.2 User Needs
+ 1. _Admin module_
+
+1.  _User module_
+
+1.  _Doctor module_   
+
+
+**Admin module**  
+
+*  Dashboard: In this section, admin can view the Patients, Doctors, Appointments and New queries.  
+
+*  Doctors: In this section, admin can add doctor’s specialisation and manage doctors (Add/Update).  
+
+*  Users: In this section, admin can view users detail(who take online appointment) and also have the right to
+*  delete an irrelevant user.  
+
+*   Patients: In this section, admin can view the patient’s details.  
+
+*   Appointment History: In this section, admin can view appointment history.  
+
+*   Contact us Queries: In this section, admin can view queries which are sent by users.  
+
+*   Doctor Session Logs: In this section, admin can see login and logout time of doctor.    
+
+*  User Session Logs: In this section, admin can see login and logout time of the user.  
+
+*   Reports: In this section, admin can view reports of patients in particular periods.  
+
+*   Patient Search: In this section, admin can search the patient with the help of patient name and mobile number.  
+
+*  Admin can also change his/her own password.  
+
+**User module (patient)**  
+
+* Dashboard: In this section, patients can view his/her profile, Appointments and Book Appointment. 
+
+*  Book Appointment: In this section, the Patient can book his/her appointment.  
+
+*  Appointment History: In this section, Patients can see his/her own appointment history.  
+
+*  Medical History: In this section, Patients can see his/her own appointment history.  
+
+* User can update his/her profile, change the password and recover the password.  
+
+**Doctor module**
+
+ * Dashboard: In this section, the doctor can view his/her own profile and online appointments.  
+
+*  Appointment History: In this section, the Doctor can see patient’s appointment history.  
+
+*  Patients: In this section, the doctor can manage patients (Add/Update).  
+
+*  Search: In this section, the doctor can search the patient with the help of patient name and mobile number.  
+
+* A doctor can also update his profile, change the password and recover the password.  
+
+## 2.2 User Needs  
+
 Administration of the hospital will use the admin module to check out all the information about doctors and
 patients. They will also connect with the people through this module.
-Patient will need to take appointment to visit doctor. For this they will use booking appointment. For
+A patient will need to make an appointment to visit a doctor. For this, they will use a booking appointment. For
 checking previous medical history patient will use medical history function.
 To check patients’ appointment doctor will use appointment history.
-In case of any information about patient doctor will use search.
-2.3 Operating Environment
+In case of any information about patient-doctor will use search.  
+
+## 2.3 Operating Environment  
+
 Hospital Management System is a web application for the hospital which manages doctors and patients. In
 this project, we will use PHP and MySQL database.
-Operating environment of this project is listed below:
-Technology Implemented : Apache Server
-Language Used: PHP 5.62 (Developed in Core PI-IF))
-Database: My SQL
-User Interface Design: HTML, AJAX, JQUERY, JAVASCRIPT
-Web Browser: Mozilla, Google Chrome, IE8,OPERA
-Software: XAMPP Server
-This web app can be accessed through desktop and smartphones.
-2.4 Constraints
-Design Constraints
-Must be easy enough to operate
-All features must work in every browser and also the interface should be the same in every browser.
-Technical Constraints
-User must be 16+
-Users must use a browser that supports JavaScripts.
-Time Constraints
-Chapter 2: Chapter 2 6
-Project should be done before the time limit.
-2.5 Assumptions
-1. User knows English.
-2. Users have internet service enabled devices.
-3.User have basic computer/mobile skills
-4. Administration has people who are capable of taking care of the system.
+Operating environment of this project is listed below:  
+
+**Technology Implemented:** Apache Server  
+
+**Language Used:** PHP 5.62 (Developed in Core PI-IF))  
+
+**Database:** My SQL  
+
+**User Interface Design:** HTML, AJAX, JQUERY, JAVASCRIPT  
+
+**Web Browser:** Mozilla, Google Chrome, IE8, OPERA  
+
+**Software:** XAMPP Server  
+
+This web app can be accessed through desktop and smartphones.  
+
+## 2.4 Constraints  
+
+****Design Constraints****  
+
+*  Must be easy enough to operate.  
+
+*  All features must work in every browser and also the interface should be the same in every browser.
+**Technical Constraints**  
+
+* User must be 16+  
+
+* Users must use a browser that supports JavaScripts.  
+
+**Time Constraints**  
+
+The project should be done before the time limit.  
+
+## ## 2.5 Assumptions  
+
+ User knows English.
+ Users have internet service enabled devices.
+User have basic computer/mobile skills  
+ Administration has people who are capable of taking care of the system.
 7
 Chapter 3
 Chapter 3
