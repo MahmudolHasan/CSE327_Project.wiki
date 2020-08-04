@@ -165,7 +165,8 @@ This web app can be accessed through desktop and smartphones.
 
 *  Must be easy enough to operate.  
 
-*  All features must work in every browser and also the interface should be the same in every browser.
+*  All features must work in every browser and also the interface should be the same in every browser.  
+
 **Technical Constraints**  
 
 * User must be 16+  
@@ -176,16 +177,21 @@ This web app can be accessed through desktop and smartphones.
 
 The project should be done before the time limit.  
 
-## ## 2.5 Assumptions  
+## 2.5 Assumptions  
 
- User knows English.
- Users have internet service enabled devices.
-User have basic computer/mobile skills  
- Administration has people who are capable of taking care of the system.
-7
-Chapter 3
-Chapter 3
-3.1 Functional Requirements
+*  The user knows English.  
+
+*  Users have internet service enabled devices.  
+
+* Users have basic computer/mobile skills.    
+
+*  Administration has people who are capable of taking care of the system.  
+
+
+# Chapter 3  
+
+## 3.1 Functional Requirements  
+
 As a patient
 I want to check doctor visiting time, bad availability, number of ICU availability, returning lab report time,
 and total cost of treatment
