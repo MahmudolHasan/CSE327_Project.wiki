@@ -1,42 +1,57 @@
 # Chapter 1
 ## Introduction
-Now, we are facing a pandemic situation due to novel Corona virus (COVID -19).In this tough
-time it is very risky to go outside and see a doctor for health issue even if it is not for corona virus.A remote
-meeting would be beneficial for both doctors and patient in this situation. And hospitals can be the medium
-by which they can reach for each other.So, a hospital management system would be could be the solution for
-hospitals ,doctors and patients.We have to make a system where all these three parties can meet their health
-related needs. 
+Now, we are facing a pandemic situation due to the novel Coronavirus (COVID -19).In this tough
+time, it is very risky to go outside and see a doctor for health issues even if it is not for coronavirus.A remote
+meeting would be beneficial for both doctors and patients in this situation. And hospitals can be the medium
+by which they can reach for each other. So, a hospital management system would be could be the solution for
+hospitals, doctors, and patients. We have to make a system where all these three parties can meet their health-related needs. 
 
 ## 1.1 Purpose  
 
-Our main target is to create such a website based system that will create a platform where patients can easily
-get treatment without hassle and risk of going outside in this pandemic situation.We are trying to bring the
-hospital into patients device where he/she can get most of the services he/she usually gets when physically
-present in hospital. Hospital authority will be in control of whole system.  
+Our main target is to create such a website-based system that will create a platform where patients can easily
+get treatment without any hassle and risk of going outside in this pandemic situation. We are trying to bring the
+hospital into a patient's device where he/she can get most of the services he/she usually gets when physically
+present in the hospital. Hospital authority will be in control of the whole system.  
 
 ## 1.2 Intended Audience
 
-The intended audience of this SRS would be patients and specific employees like manager and Receptionist,
+The Hospital Management System (HMS) is designed for any Hospital to provide a virtual place to carry out their service alongside its existing manual, paper-based system. It is also designed in such a way where a user/patient can easily navigate through the various features of this system to get their desired service. These services are to be provided in an efficient, cost-effective manner, with the goal of reducing the time and resources currently required for such tasks.The intended audience of this SRS would-be patient and specific employees like manager and Receptionist,
 consultants and System operators of the hospital with the objective to refer and analyze the information This
-system is intended also for
-1.Development team
-2.The project manager
-3.Project tester
-4.And documentation writer.
-1.3 Intended Use
-The hospital management system (HMS) is an integrated software that handles different directions of clinic
-workflows. It manages the smooth healthcare performance along with administrative, medical, legal and financial control. Due to COVID19 this system is most acceptable according to the hospital. Many unwanted
-accident occurs in this pandemic situation in medical sectors. But with this system all this incident could be
-reduced surprisingly.Doctors will take care all patient nicely that is a cornerstone for the successful operation
-of the healthcare now. information among hospital.
-*Doctors appointment list
-*Special team for telepathy treatment.
-Chapter 1: Chapter 1 3
-*Patients Lab test list.
-*Hospitalized patient list.
-* Dead people list.
-* Ambulance Used List.
-1.4 Product Scope
+the system is intended also for  
+
+* **Development team**
+
+* **The project manager**
+
+* **Project tester**
+
+* **And a documentation writer.**   
+
+
+## 1.3 Intended Use  
+
+**Developers**   
+
+Developers who will able to review this system and find out the project's drawbacks and place for improvement.--- Developers are responsible for the design and maintenance of software programs for any operating systems or applications, such as word processing or database management systems. Developers create
+software programs customized for a specific organization, or software that is suitable for a wide variety of
+consumers or business users.  
+
+**Testers**  
+
+Testing is a critical part of the development process. Test programs to ensure that they meet the
+requirements of the specification and that they are free of errors, known as bugs. Developers test the programs
+by entering data and trying out all program functions. They may also ask users to try test versions of programs
+to ensure that they are easy to use.  
+
+**Users**    
+
+At last, users can use this application and give their valuable feedback to us.   
+
+
+
+## 1.4 Product Scope   
+ 
+This 
 The scope of production management can be considered from the point of view of both strategic decisions
 influencing the production system and at the operation level. This system will be used in any hospital, clinic
 , pathology lab to get information from patient and to storing data for future usage. The strategic level
