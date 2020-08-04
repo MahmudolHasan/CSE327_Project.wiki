@@ -51,7 +51,16 @@ At last, users can use this application and give their valuable feedback to us.
 
 ## 1.4 Product Scope   
  
-This 
+This Hospital management system is created for the hospital to provide them with a virtual place where they can provide their service to the general people. Using this system will be beneficial for both the hospital and patients. It also has many unique and attractive features that will attract a user to this system and make them stay with system over another similar system. The main features are :  
+* **Easy registration**
+* **Information/help Desk**
+* **Searching Doctor by doctor's name/disease name/tags**
+* **Downloadable prescription prescribed by doctors**
+  
+
+
+
+--------------------------------------------------
 The scope of production management can be considered from the point of view of both strategic decisions
 influencing the production system and at the operation level. This system will be used in any hospital, clinic
 , pathology lab to get information from patient and to storing data for future usage. The strategic level
