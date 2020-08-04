@@ -149,13 +149,13 @@ Operating environment of this project is listed below:
 
 **Language Used:** PHP 5.62 (Developed in Core PI-IF))  
 
-** database:** My SQL  
+**database:** My SQL  
 
 **User Interface Design:** HTML, AJAX, JQUERY, JAVASCRIPT  
 
 **Web Browser:** Mozilla, Google Chrome, IE8, OPERA  
 
-** Software:** XAMPP Server  
+**Software:** XAMPP Server  
 
 This web app can be accessed through desktop and smartphones.  
 
