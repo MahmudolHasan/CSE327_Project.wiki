@@ -3,7 +3,6 @@ Date/Location: 30 -July- 2020 at 08:00 pm in Zoom
 
 Information Updates/Reminders  
 
-=============================  
 
 
 * Everyone should be able to use git, Github wiki’s, Trello, Slack.  
@@ -23,7 +22,7 @@ Information Updates/Reminders
 
 * A GitHub account will be created by a group member and invite other members to the respiratory.
 
-* User story will be modified into better conditions after eid vacation.
+* User story will be modified into better conditions after Eid vacation.
 
 * two-member will find 2 coding standards.
 
