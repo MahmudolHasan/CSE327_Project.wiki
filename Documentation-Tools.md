@@ -10,9 +10,11 @@ public $color;
 
  Methods  
 
-function set_name($name) {  
+function set_name($name) {    
 
-$this->name = $name;  
+
+$this->name = $name;    
+
 
 }  
 
