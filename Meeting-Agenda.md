@@ -1,7 +1,7 @@
 ## Meeting Agenda
 Date/Location: 30 -July- 2020 at 08:00 pm in Zoom  
 
-Information Updates/Reminders  
+### Information Updates/Reminders  
 
 
 
@@ -10,6 +10,7 @@ Information Updates/Reminders
 ### Decisions taken
 
 *  Decision about the programming language that we will use in this project.
+
 *  Decision about the frameworks.
 
 ### General Items
