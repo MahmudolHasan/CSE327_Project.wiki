@@ -11,9 +11,9 @@ End Time: 9.10 PM
 
 * It is decided that we will use PHP for coding.  
 
-* We have made our coding documentation so we need to find best
-  PHP documentation tools.
-Actions
-=======
-* 1. Search documentation tools.
-* 2. Find coding standard. 
+*  A  PHP documentation tools is needed to match our coding documentation tools.  
+
+### Actions
+
+* Find coding standard
+* Search for documentation tools.. 
