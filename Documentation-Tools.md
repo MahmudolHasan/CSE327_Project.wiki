@@ -1,14 +1,14 @@
-Doxygen Or phpdoc  
+### Doxygen Or phpdoc  
 
 
 
-// Properties  
+ Properties  
 
 public $name;  
 
 public $color;  
 
-// Methods  
+ Methods  
 
 function set_name($name) {  
 
