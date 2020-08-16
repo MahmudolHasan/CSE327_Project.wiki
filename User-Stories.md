@@ -29,7 +29,7 @@ So, I can pay a doctor according to his/her service time.
 **Confirmation/Acceptance** 
 
 * Administration can see the total hour a doctor spends on seeing patients.
-* Administration can also see the prescription prescribed by the doctor for patients.
+
 * Administration can see when doctor logs in and logout.   
 
 **As an admin**  
