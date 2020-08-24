@@ -1,9 +1,7 @@
 ### php.doc  
 
 
-
- Properties  
-
+Snippent
 public $name;  
 
 public $color;  
