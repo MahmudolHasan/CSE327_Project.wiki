@@ -1,1 +1,1 @@
-[Database Schema](www.fb.com)
+[Database Schema](https://drive.google.com/file/d/1H7ifLItlAVGmmU4yoIzRmbIEy9DVKYDj/view?usp=sharing)
