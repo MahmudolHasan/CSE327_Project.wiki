@@ -16,4 +16,22 @@ End Time: 9.10 PM
 ### Actions
 
 * Find coding standard
-* Search for documentation tools.. 
+* Search for documentation tools..     
+
+
+### # Date/Location: 17-08-2020 , Messenger 
+
+Attendees: Mahmudol Hasan Tushar,Tashfiquzzamana Bhuiyan, Mariya Nisha ,Sarina Sultana  
+
+
+Start Time: 9.30 PM  
+
+End Time: 10.10 PM  
+
+### Decisions taken in this meeting 
+
+* Database Schema design assign to a group member.  
+
+*   
+
+
