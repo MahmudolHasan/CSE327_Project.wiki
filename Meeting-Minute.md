@@ -1,4 +1,4 @@
-### # Date/Location: 30-07-2020 , ZOOM  
+### #1. Date/Location: 30-07-2020 , ZOOM  
 
 Attendees: Mahmudol Hasan Tushar,Tashfiquzzamana Bhuiyan, Mariya Nisha ,Sarina Sultana  
 
@@ -11,7 +11,7 @@ End Time: 9.10 PM
 
 * It is decided that we will use PHP for coding.  
 
-*  A  PHP documentation tools is needed to match our coding documentation tools.  
+*  A  PHP documentation tool is needed to match our coding documentation tools.  
 
 ### Actions
 
@@ -19,7 +19,7 @@ End Time: 9.10 PM
 * Search for documentation tools..     
 
 
-### # Date/Location: 17-08-2020 , Messenger 
+### # 2. Date/Location: 17-08-2020 , Messenger 
 
 Attendees: Mahmudol Hasan Tushar,Tashfiquzzamana Bhuiyan, Mariya Nisha ,Sarina Sultana  
 
@@ -30,8 +30,10 @@ End Time: 10.10 PM
 
 ### Decisions taken in this meeting 
 
-* Database Schema design assign to a group member.  
+* Database Schema will be drawn in www.lucidchart.com 
 
-*   
+* Class Diagram will be drawn in app.genmymodel.com
+
+
 
 
