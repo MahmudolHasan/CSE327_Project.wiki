@@ -1,6 +1,6 @@
  ## Meeting Minutes 3
- # Date: 15-09-2020
- # Location:-Zoom Meet.
+ * # Date: 15-09-2020
+ * # Location:-Zoom Meet.
 
 ## Attendees: [Mahmudol Hasan Tushar,Tashfiquzzamana Bhuiyan, Mariya Nisha ,Sarina Sultana]
 
@@ -8,11 +8,10 @@ Start Time: [9:00 pm]
 End Time: [10:00 pm]
 
 ## Decisions
-
-•# * We will start our coding individually 
-•# * Create branches individually
-•# * Do testing (At least one function)
-•# * Black box testing 
+* We will start our coding individually 
+* Create branches individually
+* Do testing (At least one function)
+* Black box testing 
 
 ## Actions
 * 1.Start our coding individually.
@@ -25,10 +24,10 @@ End Time: [10:00 pm]
     
 ***
   Name	                                 Action	                Dateline
-1.Mahmudol Hasan Tushar	              Coding & testing	       22-09-2020
-2.Tashfiquzzamana Bhuiyan	      Coding & testing	      22-09-2020
-3.Mariya Nisha	                     Coding & testing          22-09-2020
-4.Sarina Sultana	             Coding & testing	       22-09-2020
+* 1.Mahmudol Hasan Tushar	              Coding & testing	       22-09-2020
+* 2.Tashfiquzzamana Bhuiyan	      Coding & testing	      22-09-2020
+* 3.Mariya Nisha	                     Coding & testing          22-09-2020
+* 4.Sarina Sultana	             Coding & testing	       22-09-2020
 
 
 
